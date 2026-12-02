@@ -6,15 +6,15 @@
   <section class="hero" aria-labelledby="hero-h">
     <div class="wrap hero__body">
       <div class="hero__copy">
-        <p class="hero__kicker">For everyone who doesn't follow sports</p>
-        <h1 class="hero__h" id="hero-h">“Did you catch <span class="hero__hl">the game?</span>”</h1>
-        <span class="hero__bar" aria-hidden="true"></span>
+        <p class="hero__kicker">For people who don't follow sports</p>
+        <h1 class="hero__h" id="hero-h">Did you catch the <span class="hero__red">game?</span></h1>
         <p class="hero__sub"><strong>Of course you didn't.</strong> Now fake it like you did. Two minutes here gets you through five minutes of sports chatter.</p>
         {{> signup id="hero" tone="light"}}
         {{> badges}}
       </div>
       <div class="hero__phone">
         {{> screen-home alt="The app's Home screen: today's big story, Bears stun Packers on a last-second kick, and last night's scores" load="now"}}
+        <p class="slip" aria-label="Your line: Can't believe that kick went in."><span class="slip__k" aria-hidden="true">YOUR LINE</span><span class="slip__t" aria-hidden="true">“Can't believe that kick went in.”</span></p>
       </div>
     </div>
   </section>
@@ -27,21 +27,16 @@
   </div>
 
   <!-- THE CHEAT SHEET -->
-  <section class="sheet on-ink" aria-labelledby="sheet-h">
-    <div class="wrap sheet__grid">
-      <div>
-        <p class="label label--bar">The cheat sheet</p>
-        <h2 class="sheet__h" id="sheet-h">Sound like you know what you're talking about.</h2>
-        <p class="sheet__intro">Every morning, the one game everyone's talking about, boiled down to the score, the big moment, and a line to say.</p>
-      </div>
-      <table class="sheet__table">
-        <caption class="sr-only">A sample cheat sheet</caption>
-        <tbody>
-          <tr><th scope="row">The score</th><td>Bears 24, Packers 21</td></tr>
-          <tr><th scope="row">The big moment</th><td>A 50-yard kick with two seconds left.</td></tr>
-          <tr class="sheet__your"><th scope="row">Your line</th><td><span class="sheet__line">“Can't believe that kick went in.”</span></td></tr>
-        </tbody>
-      </table>
+  <section class="sheet" aria-labelledby="sheet-h">
+    <div class="wrap">
+      <p class="label label--bar">The cheat sheet</p>
+      <h2 class="sheet__h" id="sheet-h">Sound like you know what you're talking about.</h2>
+      <p class="sheet__intro">Every morning, the one game everyone's talking about, boiled down to the score, the big moment, and a line to say.</p>
+      <ul class="sheet__cols">
+        <li class="sheet__col"><span class="sheet__k">The score</span><p class="sheet__v">Bears 24, Packers 21</p></li>
+        <li class="sheet__col"><span class="sheet__k">The big moment</span><p class="sheet__v">A 50-yard kick with two seconds left.</p></li>
+        <li class="slip"><span class="slip__k">YOUR LINE</span><p class="slip__t">“Can't believe that kick went in.”</p></li>
+      </ul>
     </div>
   </section>
 
